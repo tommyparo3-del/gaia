@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>San Valentino ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffe6f0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        img {
+            width: 250px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: #e60073;
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        #yesBtn {
+            background-color: #ff4da6;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #999;
+            color: white;
+        }
+
+        .big {
+            font-size: 28px;
+            padding: 20px 40px;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-size: 18px;
+            color: #e60073;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="./tommy.jpg">
+    <h1>Cema vuoi essere il mio San Valentino? ❤️</h1>
+
+    <div class="buttons">
+        <button id="yesBtn">Sì</button>
+        <button id="noBtn">No</button>
+    </div>
+
+    <div id="message"></div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const message = document.getElementById("message");
+
+    noBtn.addEventListener("click", function() {
+        noBtn.style.display = "none";
+        yesBtn.classList.add("big");
+        message.textContent = 'Hai sicuramente sbagliato a schiacciare';
+    });
+
+    yesBtn.addEventListener("click", function() {
+        message.textContent = "Brava cema, preparati per il 13/02 sera😉🤍";
+    });
+</script>
+
+</body>
+</html>
